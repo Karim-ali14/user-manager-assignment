@@ -1,3 +1,16 @@
 <resources>
     <string name="app_name">UserManager</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="input">input</string>
+    <string name="show_users">show users</string>
+    <string name="no_users_found">No users found</string>
+    <string name="gender">Gender</string>
+    <string name="gender_with_value">Gender: %1$s</string>
+    <string name="age">Age</string>
+    <string name="age_with_value">Age: %1$d</string>
+    <string name="show_user">Show User</string>
+    <string name="save_user">Save User</string>
+    <string name="job_title">Job Title</string>
+    <string name="name">Name</string>
 </resources>
