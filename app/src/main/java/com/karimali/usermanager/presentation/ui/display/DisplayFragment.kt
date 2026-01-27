@@ -14,6 +14,8 @@ import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.karimali.usermanager.R
 import com.karimali.usermanager.core.models.ResultState
+import com.karimali.usermanager.core.utils.gone
+import com.karimali.usermanager.core.utils.visible
 import com.karimali.usermanager.databinding.FragmentDisplayBinding
 import com.karimali.usermanager.databinding.FragmentInputBinding
 import com.karimali.usermanager.databinding.FragmentInputBinding.bind
@@ -70,26 +72,26 @@ class DisplayFragment : BaseFragment<FragmentDisplayBinding>(
     }
 
     private fun showLoading() {
-        binding.pbLoading.isVisible = true
-        binding.rvUsers.isVisible = false
-        binding.tvEmpty.isVisible = false
+        binding.pbLoading.visible()
+        binding.rvUsers.gone()
+        binding.tvEmpty.gone()
     }
 
     private fun showUsers(users: List<UserEntity>) {
-        binding.pbLoading.isVisible = false
-        binding.tvEmpty.isVisible = false
-        binding.rvUsers.isVisible = true
+        binding.pbLoading.gone()
+        binding.tvEmpty.gone()
+        binding.rvUsers.visible()
         usersAdapter.submitList(users)
     }
 
     private fun showEmpty() {
-        binding.pbLoading.isVisible = false
-        binding.rvUsers.isVisible = false
-        binding.tvEmpty.isVisible = true
+        binding.pbLoading.gone()
+        binding.rvUsers.gone()
+        binding.tvEmpty.visible()
     }
 
     private fun showError(message: String) {
-        binding.pbLoading.isVisible = false
+        binding.pbLoading.gone()
         Toast.makeText(requireContext(), message, Toast.LENGTH_SHORT).show()
     }
 }
