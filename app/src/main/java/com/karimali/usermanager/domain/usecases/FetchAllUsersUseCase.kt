@@ -1,6 +1,7 @@
 package com.karimali.usermanager.domain.usecases
 
 import com.karimali.usermanager.core.models.ResultState
+import com.karimali.usermanager.data.mappers.toEntity
 import com.karimali.usermanager.domain.entities.UserEntity
 import com.karimali.usermanager.domain.repositories.UserRepository
 import kotlinx.coroutines.flow.Flow

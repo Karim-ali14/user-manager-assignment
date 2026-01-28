@@ -11,6 +11,4 @@ data class UserDto(
     val age: Int,
     val jobTitle: String,
     val gender: String
-) {
-    fun toEntity() = UserEntity(id, name, age, jobTitle, gender)
-}
+)
